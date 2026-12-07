@@ -41,7 +41,8 @@
 <p class="link-card"><a href="https://github.com/postgrowthsg/pgs-archive-bot/" target="_blank" rel="noopener"><span class="card-label">repo</span><span class="card-url">github.com/postgrowthsg/pgs-archive-bot</span><span class="card-arrow">&#8599;</span></a></p>
 <p>The average person learns more about an organisation through their social media, this is especially true for civil society groups in Singapore. An issue is that Instagram (beyond the… algo) only allows for a linear, one-way scrolling of the page. Everything is chronological, nothing is categorised. You don’t really get a sense of what is important to the organisation, what they’ve done a lot of, very little of, or nothing of… at all!</p>
 <p>I’m hoping to build a really lightweight and easy-to-use tool for such organisations (aka groups that need their audience to have context) to upload and categorise things easily. I begin with a familiar context -- PostGrowth Singapore and our resource hub! Basically, you send something to a telegram bot, the bot prompts you to categorise it, the bot sends it to a Google spreadsheet which then goes onto the website -- EZPZ!</p>
-<p>We’re currently still iterating… so keep a lookout</p>]]></content:encoded>
+<p>We’re currently still iterating… so keep a lookout</p>
+<figure class="loop-video"><video src="https://hclovecraft00.github.io/writing/pgs-archive/archive-reel.mp4" autoplay muted loop playsinline preload="auto"></video></figure>]]></content:encoded>
   </item>
   <item>
     <title>Puppet rig</title>
@@ -235,8 +236,7 @@ hurtling away amidst the stars like diamonds</p>]]></content:encoded>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and again </p>
 <p>and</p>
 <p>&nbsp;again</p>
-<p>i’ll take the last train</p>
-]]></content:encoded>
+<p>i’ll take the last train</p>]]></content:encoded>
   </item>
   <item>
     <title>i am no peach</title>

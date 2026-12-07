@@ -22,7 +22,6 @@ body{
 /* top bar: back link left, live clock right */
 .topbar{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:4rem; gap:1rem; }
 .home{ font-size:1.05rem; color:var(--ink); text-decoration:none; }
-.home:hover{ opacity:.6; }
 .clock{ font-size:0.95rem; text-align:right; }
 
 /* titles */
