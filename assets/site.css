@@ -1,0 +1,89 @@
+/* hclovecraft00.github.io — the "rooms" design (Harper's Figma "New" page, 10 Dec 2026).
+   Measurements are from the 1440 × 900 Figma frames; Reflections is the baseline.
+   Loaded after writing.css, which still styles the body of a post. */
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink); padding: 0; min-height: 100vh; min-height: 100dvh;
+  font-family: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 15.14px; line-height: 24.23px;
+  -webkit-font-smoothing: antialiased; position: relative;
+}
+a { color: inherit; text-underline-offset: 3px; }
+.p-set, .p-home { min-height: 900px; }
+
+/* ---- folder tree (top left) ---- */
+.tree { position: absolute; left: 60px; top: 61px; font-family: "Arial Unicode MS", Arial, Helvetica, sans-serif; font-size: 16.39px; line-height: 22px; letter-spacing: .02em; }
+.tree .node { position: absolute; white-space: nowrap; text-decoration: none; }
+.tree a.node:hover, .tree .here { text-decoration: underline; text-underline-offset: 3px; }
+.tree-lines { position: absolute; left: 0; top: 0; overflow: visible; }
+.tree-lines path { fill: none; stroke: var(--ink); stroke-width: 1.42; }
+
+/* ---- floorplan (bottom left; on a post, top left and smaller) ---- */
+.dock { position: fixed; left: 56.5px; bottom: 64.5px; width: max(280px, min(667px, 46vw, calc((100vh - 430px) * 1.611))); z-index: 5; }
+.p-item .dock { top: 157.5px; bottom: auto; width: min(531.6px, 36vw); }
+.floorplan { display: block; width: 100%; height: auto; overflow: visible; }
+.floorplan .room rect { fill: transparent; cursor: pointer; }
+.floorplan .room:focus { outline: none; }
+.floorplan .room:focus-visible rect { stroke: var(--ink); stroke-width: 3; stroke-dasharray: 6 4; }
+
+/* ---- "normal dropdown" (top right) and the menu ---- */
+.menu-trigger { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.menu-trigger.corner { position: absolute; top: 45px; right: 49px; z-index: 10; }
+.menu { position: fixed; inset: auto; margin: 0; width: 220px; box-sizing: border-box; padding: 5.6px 0; background: #fff; color: #16130f; border: 1px solid #9aa0a6; font-size: 14.08px; line-height: 17px; }
+.menu a { display: block; padding: 6.7px 14.4px; text-decoration: none; color: #16130f; }
+.menu a:hover, .menu a:focus-visible { background: rgba(22, 19, 15, .06); outline: none; }
+
+/* ---- the page itself (right) ---- */
+.col { position: relative; margin-left: 56.53vw; width: 533px; max-width: calc(100vw - 56.53vw - 40px); padding: 155px 0 80px; }
+.col h1.set-title { font-size: 15.14px; line-height: 24.23px; font-weight: 400; margin: 0 0 8.8px; text-decoration: underline; text-underline-offset: 3px; }
+.writeup, .home-text { width: 510px; max-width: 100%; }
+.writeup p, .home-text p { margin: 0 0 24.23px; }
+.writeup p:last-child, .home-text p:last-child { margin-bottom: 0; }
+.home-text em { font-style: italic; }
+.home-text .centre { text-align: center; }
+.outlinks { margin: 18px 0 0; padding-left: 22px; }
+.outlinks li { margin: 0; }
+.outlinks a { text-decoration: none; }
+.outlinks a:hover { text-decoration: underline; }
+.rows { margin-top: 18px; }
+.row { display: block; position: relative; height: 64px; padding-left: 5px; font-size: 24px; line-height: 58px; text-decoration: none; white-space: nowrap; }
+.row::after { content: ""; position: absolute; left: 0; top: 51px; width: 531px; max-width: 100%; border-top: 1px solid currentColor; }
+.row:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* poems as stars */
+.stars { position: absolute; left: 0; top: 330px; width: 600px; height: 530px; pointer-events: none; }   /* stars start 330px down the page, as in Figma */
+.star { position: absolute; display: block; pointer-events: auto; text-decoration: none; }
+.star svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.star-label { position: absolute; width: 94px; font-family: "Arial Unicode MS", Arial, Helvetica, sans-serif; font-size: 25.55px; line-height: 15.97px; color: #fff; white-space: pre-line; }
+.star:hover .star-label, .star:focus-visible .star-label { text-decoration: underline; }
+.star:hover svg path { filter: brightness(1.04); }
+
+/* ---- a post ---- */
+.p-item .col { margin-left: 44.03vw; width: 660px; max-width: calc(100vw - 44.03vw - 40px); padding: 120px 0 96px; }
+.crumbs { font-size: 12.8px; line-height: 15px; margin: 0 0 25.6px; }
+.piece { max-width: none; }
+.piece h1.title { font-family: "Inter", -apple-system, Arial, sans-serif; font-size: 54.4px; line-height: 57.1px; font-weight: 400; margin: 0; color: var(--ink); }
+.piece .subtitle { font-size: 17.6px; line-height: 24.6px; margin: 12.8px 0 0; color: var(--ink); }
+.piece .date { font-size: 13.6px; line-height: 16px; margin: 9.6px 0 41.6px; color: var(--ink); }
+.piece h1.title + .date { margin-top: 12.8px; }
+.body ul.link-list { list-style: disc; padding-left: 22px; margin: 0 0 19.2px; }
+.body ul.link-list li { margin: 0; }
+.body ul.link-list a { text-decoration: none; }
+.body ul.link-list a:hover { text-decoration: underline; }
+.body figure.loop-video video { display: block; width: min(320px, 80vw); height: auto; margin: 0 auto; box-shadow: 0 2px 12px rgba(0, 0, 0, .10); }
+.sign { color: var(--ink); }
+
+/* ---- phones and narrow windows: one column — tree, page, floorplan ---- */
+@media (max-width: 900px) {
+  .p-set, .p-home { min-height: 0; }
+  .menu-trigger.corner { top: 16px; right: 16px; }
+  .tree { position: relative; left: auto; top: auto; margin: 56px 16px 0; zoom: .6; }
+  .col, .p-item .col { margin: 32px 16px 0; width: auto; max-width: none; padding: 0 0 8px; }
+  .p-item .col { margin-top: 56px; }
+  .writeup, .home-text { width: auto; }
+  .row { font-size: 20px; white-space: normal; height: auto; line-height: 30px; padding: 12px 0 14px 5px; }
+  .row::after { top: auto; bottom: 0; width: 100%; }
+  .stars { position: relative; top: 0; zoom: .58; margin-top: 24px; }
+  .dock, .p-item .dock { position: static; width: auto; max-width: 667px; margin: 40px 12px 48px; }
+  .piece h1.title { font-size: 35.2px; line-height: 38px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
