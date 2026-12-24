@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PGS Archive — Harper Chew</title>
-<meta name="description" content="The average person learns more about an organisation through their social media, this is especially true for civil society groups in Singapore. An issue…">
+<meta name="description" content="creating a digital community garden">
 <link rel="canonical" href="https://hclovecraft00.github.io/writing/pgs-archive/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Harper Chew">
 <meta property="og:url" content="https://hclovecraft00.github.io/writing/pgs-archive/">
 <meta property="og:title" content="PGS Archive — Harper Chew">
-<meta property="og:description" content="The average person learns more about an organisation through their social media, this is especially true for civil society groups in Singapore. An issue…">
+<meta property="og:description" content="creating a digital community garden">
 <meta property="og:image" content="https://hclovecraft00.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Harper Chew’s hand-drawn floorplan of the site">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "PGS Archive", "description": "The average person learns more about an organisation through their social media, this is especially true for civil society groups in Singapore. An issue…", "url": "https://hclovecraft00.github.io/writing/pgs-archive/", "mainEntityOfPage": "https://hclovecraft00.github.io/writing/pgs-archive/", "datePublished": "2026-11-04", "inLanguage": "en", "image": "https://hclovecraft00.github.io/assets/og-image.png", "author": {"@type": "Person", "name": "Harper Chew", "url": "https://hclovecraft00.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "PGS Archive", "description": "creating a digital community garden", "url": "https://hclovecraft00.github.io/writing/pgs-archive/", "mainEntityOfPage": "https://hclovecraft00.github.io/writing/pgs-archive/", "datePublished": "2026-12-24", "inLanguage": "en", "image": "https://hclovecraft00.github.io/assets/og-image.png", "author": {"@type": "Person", "name": "Harper Chew", "url": "https://hclovecraft00.github.io/"}}</script>
 <script data-goatcounter="https://hclovecraft00.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <meta name="theme-color" content="#3cadbd">
 <link rel="alternate" type="application/rss+xml" title="Harper Chew — writing" href="/feed.xml">
@@ -35,14 +35,53 @@ html,body{margin:0;}body{background:var(--bg);color:var(--ink);padding:0;min-hei
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">me</a> › <a href="/civic-tools/">civic tools</a> › <span aria-current="page">PGS Archive</span></nav>
   <article class="piece">
     <h1 class="title">PGS Archive</h1>
-    
-    <div class="date">4 November 2026</div>
+    <p class="subtitle">creating a digital community garden</p>
+    <div class="date">24 December 2026</div>
     <div class="body">
 <ul class="link-list"><li><a href="https://postgrowthsg.github.io/" target="_blank" rel="noopener">Website →</a></li><li><a href="https://github.com/postgrowthsg/pgs-archive-bot/" target="_blank" rel="noopener">Code Repo →</a></li></ul>
-<p>The average person learns more about an organisation through their social media, this is especially true for civil society groups in Singapore. An issue is that Instagram (beyond the… algo) only allows for a linear, one-way scrolling of the page. Everything is chronological, nothing is categorised. You don’t really get a sense of what is important to the organisation, what they’ve done a lot of, very little of, or nothing of… at all!</p>
-<p>I’m hoping to build a really lightweight and easy-to-use tool for such organisations (aka groups that need their audience to have context) to upload and categorise things easily. I begin with a familiar context -- PostGrowth Singapore and our resource hub! Basically, you send something to a telegram bot, the bot prompts you to categorise it, the bot sends it to a Google spreadsheet which then goes onto the website -- EZPZ!</p>
-<p>We’re currently still iterating… so keep a lookout</p>
+<h2><strong>1.0 What is it?</strong></h2>
+<p>The Postgrowth Archive is a digital community garden of sorts. Put very simply, you share something by submitting a link to a <a href="https://t.me/pgs_archive_bot">Telegram bot</a>, and the archive grows as more people tend to it. The bot asks you to categorise the link, then pushes it to a spreadsheet, which feeds the site. There, entries are clustered by theme, so you can see (at a glance) what has been done or written about a lot, and what hasn’t been touched at all.</p>
+<h2><strong>2.0 How did it come about?</strong></h2>
+<h3><strong>2.1 The designer as a magician</strong></h3>
+<p>To borrow John C. Jones’s metaphor of the designer as a magician, it really was a bunch of things that just so happened to collide in my brain.</p>
+<figure><img src="designer-as-magician.png" alt="PGS Archive"></figure>
+
+<h3><strong>2.2 Tech and its societal implications</strong></h3>
+<p>The idea came about during a discussion on technology and its impact on society. There is a constant narrative of upskilling to stay relevant, and the silent bit about getting left behind if you don’t. One would also expect technological progress to cut the hours we work. I suppose that’s true, if you count the jobs automated away (zero hours worked!).</p>
+<p>In 1930, Keynes predicted that by 2030, his grandchildren’s generation would be rich enough to work a “fifteen-hour week” (<a href="https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm">Keynes 1930</a>). It’s about to be 2027, btw.</p>
+<p>Jevons paradox speaks to this. In 1865, the economist William Stanley Jevons noticed that as steam engines got more efficient, Britain started burning more coal. As he put it: “It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption” (Jevons 1865). I think the same thing continues to happen. Each gain in efficiency gets spent on doing more instead of less.</p>
+<p>For most of us, technological progress doesn’t show up as time back, or as a massive jump in quality of life. Instead, it can feel like an alien force pushed onto us.</p>
+<h3><strong>2.3 Social media for civil society</strong></h3>
+<p>We were also talking about social media and the algorithm: how civil society groups have to work so hard to make content that appeals to both the algorithm and their audience (which are often incongruent). We talked about ways of gaming the algorithm, e.g. posting x times a week, or tagging and collaborating with lots of other organisations on our posts. Postgrowth itself is a rather academic field (for good or for bad), and condensing all that literature into viral zingers felt neither comfortable nor productive.</p>
+<p>The social media feed also isn’t optimised for “historical context”, if you will. It’s optimised for short-form, day-in-my-life posts: little bits and pieces that build an <a href="https://www.disambiguity.com/ambient-intimacy/">“ambient intimacy”</a> (Leisa Reichelt’s term, which I also wrote about in <a href="https://hclovecraft00.github.io/writing/pigeon-mail/">Pigeon mail</a>), not content for organisations trying to enact change. When you look at the Postgrowth Instagram (or any Instagram, really), you don’t get a sense of what has been done a lot, what has been done very little, and what hasn’t been done at all. At most, an organisation can group stories into highlights, as a way of saying: “Hey! We did a lot on this, so much so that we needed a highlight.”</p>
+<p>For an organisation trying to draw people in and work collaboratively with them, people need to be able to see where they can help.</p>
+<p>Similarly, in the Postgrowth Telegram channel, newcomers often ask us “where to begin”, and we usually point them to our website, with its long list of HTML pages.</p>
+<figure><img src="screenshot-2026-12-24-at-5.23.44-pm.png" alt="The old site"><figcaption>The old site</figcaption></figure>
+
+<h2><strong>3.0 One big and two smaller questions</strong></h2>
+<p>It came down to one big question: how might technology bring more people into the fold, going against the displacement and insecurity so often attached to it?</p>
+<p>Under that big question sit two smaller ones:</p>
+<ol>
+<li>How might we present information (academic articles, videos, blogs, etc.) in a way that shows its diversity and intersections?</li>
+<li>How might we present efforts (things that have been done) in a way that gives the viewer immediate context of what has historically been done, and what has yet to be done?</li>
+</ol>
+<p>The answer to the big question lay in the infrastructure. The archive grows as people add to it through a Telegram bot. Anyone can text the bot, with a few guardrails (an admin has to approve your first entry, for example). The bot accepts links and asks you to categorise them, and every entry is sent to the site.</p>
+<p>The smaller questions are answered by the design of the site, which uses clusters and nodes to show where most things have historically been done and written about. For example, if you look at PGS Efforts &gt; Labour, you quickly realise how little has been done on Job Sharing: there is only one entry, the Tripartite Alliance for Fair &amp; Progressive Employment Practices. At a time when job insecurity and displacement are so high, it’s weird that this is all there is.</p>
+<figure><img src="screenshot-2026-12-24-at-5.25.40-pm.png" alt="The Labour card and the efforts within it"><figcaption>The Labour card and the efforts within it</figcaption></figure>
+
+<p>This could mean we’re missing information, which an outside viewer can hopefully fill in. Or it could be the reality: there really is only one initiative tackling this problem, so more time, energy and work need to go into it.</p>
+<h2><strong>4.0 A boring tool…</strong></h2>
+<p>My solution is boring. It solves the problem exactly to the degree you want it solved. Perhaps it’s not the most convenient (people have to submit things manually, rather than have an AI read the chat all the time), or the sexiest (an AI categoriser-mind-mapper or whatever). But I think we need more boring things that are useful.</p>
+<p>I borrow this from my interest in permacomputing, or more specifically, the idea of a convivial tool: one that can be “easily used, by anybody, as often or as seldom as desired, for the accomplishment of a purpose chosen by the user” (Illich 1973). The bot is free, anyone can text it, and you choose what to share.</p>
+<p>A community isn’t top-down. It needs a dynamic of giving and receiving. It is a fundamentally human thing, and it should be preserved. I reject the belief that technology is inherently at odds with nature and humanity. To borrow from Björk: “The word ‘nature’ and the word ‘techno’ mean the same thing – it just depends if you look at it from the past or from the future. We must live with both; we can’t be just nature or just techno” (<a href="https://www.goodreads.com/quotes/3238049-the-word-nature-and-the-word-techno-mean-the-same">Björk, 1997</a>).</p>
+<p>We need a better approach to tech: to what it can do for us, and what we can do with it.</p>
+<p>Here’s to more experiments! Come tend the garden with us: <a href="https://postgrowthsg.github.io/">postgrowthsg.github.io</a></p>
 <figure class="loop-video"><video src="archive-reel.mp4" autoplay muted loop playsinline preload="auto"></video></figure>
+
+<p>Illich, I. (1973). <em>Tools for Conviviality</em>. Harper &amp; Row.<br />
+Jevons, W. S. (1865). <em>The Coal Question</em>. Macmillan.<br />
+Jones, J. C. (1992). <em>Design Methods</em> (2nd ed.). Van Nostrand Reinhold.<br />
+Keynes, J. M. (1930). Economic possibilities for our grandchildren. In <em>Essays in Persuasion</em>.</p>
     </div>
     <div class="sign">— harper</div>
   </article>
