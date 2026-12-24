@@ -65,6 +65,8 @@ a { color: inherit; text-underline-offset: 3px; }
 .piece .subtitle { font-size: 17.6px; line-height: 24.6px; margin: 12.8px 0 0; color: var(--ink); }
 .piece .date { font-size: 13.6px; line-height: 16px; margin: 9.6px 0 41.6px; color: var(--ink); }
 .piece h1.title + .date { margin-top: 12.8px; }
+.piece h1.title::before { content: "<"; }   /* the brackets are styling, so search engines read the title alone */
+.piece h1.title::after { content: ">"; }
 .body ul.link-list { list-style: disc; padding-left: 22px; margin: 0 0 19.2px; }
 .body ul.link-list li { margin: 0; }
 .body ul.link-list a { text-decoration: none; }

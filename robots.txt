@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /me/
+
+Sitemap: https://hclovecraft00.github.io/sitemap.xml
